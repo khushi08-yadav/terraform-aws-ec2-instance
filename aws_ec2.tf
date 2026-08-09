@@ -51,6 +51,6 @@ resource "aws_security_group" "allow_ssh"{
         volume_type = "gp3"
     }
     tags = {
-        name = "Terraform-EC2"
+        Name = "Terraform-EC2"
     }
   }
